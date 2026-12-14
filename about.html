@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        body {
+            background: url('Docimg.jpg') no-repeat center center fixed; 
+            background-size: cover;
+            font-family: 'Roboto', Arial, sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            color: #0077b6;
+            text-align: center;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .team-member {
+            flex: 1 1 calc(33.333% - 20px);
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .team-member img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 2px solid #007bff;
+        }
+
+        .team-member-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .team-member-info h3 {
+            margin: 0 0 10px;
+            color: #333;
+        }
+
+        .team-member-info p {
+            margin: 5px 0;
+            color: #777;
+        }
+
+        .navbar {
+            background-color: #0077b6;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+        }
+
+        .nav-links a,
+        .auth-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .auth-links a:hover {
+            background-color: #005a8e;
+        }
+
+        .auth-links a {
+            margin-left: 16px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #005a8e;
+        }
+
+        @media (max-width: 768px) {
+            .team-member {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-links">
+                <a href="index.php">Home</a>
+                <a href="doctors.php">Explore Doctors</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="auth-links">
+                <a href="book_appointment.php">Booking</a>
+                <a href="doctor1/login.php">Doctor</a>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>About Us</h1>
+        <p>Welcome to Our Medical Practice! At <strong>Doctors Reservation</strong>, we are dedicated to providing exceptional healthcare services to our community. Our team of highly skilled and compassionate doctors, nurses, and support staff are committed to ensuring that every patient receives personalized and comprehensive care.</p>
+        <p>Thank you for choosing <strong>Doctors Reservation</strong> as your trusted healthcare provider. We look forward to serving you and helping you achieve your health goals.</p>
+        
+        <h2>Our Team</h2>
+        <div class="team-members">
+            <div class="team-member">
+
+                <div class="team-member-info">
+                    <h3>Tarek Saad</h3>
+                    <p>Email: tareksaad@gmail.com</p>
+                </div>
+            </div>
+            <div class="team-member">
+
+                <div class="team-member-info">
+                    <h3>Behar Nacereddine</h3>
+                    <p>Email: beharnacereddine@gmail.com</p>
+                </div>
+            </div>
+            <div class="team-member">
+    
+                <div class="team-member-info">
+                    <h3>Boukhrissa Yazid</h3>
+                    <p>Email: boukhrissayazid@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
